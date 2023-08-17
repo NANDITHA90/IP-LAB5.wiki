@@ -18,21 +18,15 @@
 ### **f)** Enter : “ipconfig /renew” (to again be allocated an IP address for your computer)
 - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/3bba207e-9154-4628-9acf-d5f60e8c5fbc)
 
-### **g)** LENGTH
-- Length of each of the first six TCP Segments :
-  - **1st** Segment : **565**
-  - **2nd** Segment : **1460**
-  - **3rd** Segment : **1460**
-  - **4th** Segment : **1460**
-  - **5th** Segment : **1460**
-  - **6th** Segment : **1460**
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/8002ef0a-42f9-4485-b8f0-f38fe58ab970)
+### **g)** Stop Wireshark Packet Capture.
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/2aeb2745-709c-4bc5-9b1e-bd64111b8412)
 
-### **h)** RETRANSMITTED SEGMENTS (Trace File)
-- **NO**, there are no Retransmitted Segments in the trace file since in the time sequence graph (stevens), all sequence numbers are strictly increasing.
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/42f8d8ee-8e17-4380-bb50-bad73011ecd0)
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/f879b64f-bb98-4e4a-b009-8efa998b2046)
 
+# 2) DHCP WIRESHARK
+
+### **a)** DHCP messages sent over UDP or TCP
+- **UDP**
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/3b2b2b38-1dad-46ef-8c38-a2e44a1419c0)
 
 ### **i)** THROUGHPUT (bytes transferred per unit time) 
 - **Throughput Value =  Total Bytes Transferred / Time Duration** 
@@ -41,7 +35,7 @@
 - THROUGHPUT Value :  **2808151.876198302 Bytes/Second** (or) **2.808 MBps**
 
 
-# 2) UDP WIRESHARK
+
 
 ### **j)** FIELDS IN UDP HEADER
 - **Source Port**
