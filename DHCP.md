@@ -29,19 +29,14 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/3b2b2b38-1dad-46ef-8c38-a2e44a1419c0)
 - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/0fef867d-4f2a-4cdc-a350-30223372fa22)
 
+### **b)** TIMING DATAGRAM 
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/3f0a97a0-03f1-46ce-869e-f23889c20f99)
 
 
 
 
 
 
-
-
-### **i)** THROUGHPUT (bytes transferred per unit time) 
-- **Throughput Value =  Total Bytes Transferred / Time Duration** 
-- Total Bytes Transferred : **164041**
-- Time Duration : **0.058416**
-- THROUGHPUT Value :  **2808151.876198302 Bytes/Second** (or) **2.808 MBps**
 
 
 
