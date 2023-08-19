@@ -43,34 +43,85 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/7cde41df-2d6a-443e-9964-a72004d5b55b)
 
 ### **d)** DHCP Discover & DHCP Request 
-- DHCP Discover
+- **DHCP Discover**
   - A DHCP Discover message is sent by a DHCP client to request network configuration parameters.
   - It is typically broadcasted on the local network to discover available DHCP servers.
   - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/aa0c2ca9-495e-4cc9-9c2f-36a718f05515)
-- DHCP Request 
+- **DHCP Request** 
   - A DHCP Request message is sent by a DHCP client to formally request the offered network configuration parameters from a specific DHCP server.
   - It is sent in response to a DHCP Offer message from the server. 
   - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/2dae8bc4-36f0-4c9f-98ef-cad1fa8d6cbc)
 
-### **l)** VALUE in LENGTH FEILD
-- The value in the Length field of a UDP header represents the **TOTAL LENGTH of the UDP DATAGRAM**, including both the **UDP HEADER and the UDP DATA (PAYLOAD)**.
-- The Length field indicates the length of the **ENTIRE UDP PACKET** in **BYTES**.
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/fad634ad-aec1-436f-91d7-f25dc9c84b0a)
-- In the data provided above, **UDP header is 8 bytes long**, it means that the **UDP data (payload) is 50 bytes long**.
+### **e)** VALUE of the TRANSACTION-ID 
+- **FIRST Set**
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/9c91e4f1-f4ec-4e13-b186-e20c2e0923c1)
+  - DHCP **Discover** - Transaction ID **0x3e5e0ce3**
+  - DHCP **Offer**    - Transaction ID **0x3e5e0ce3**
+  - DHCP **Request**  - Transaction ID **0x3e5e0ce3**
+  - DHCP **ACK**      - Transaction ID **0x3e5e0ce3**
 
-### **m)** PROTCOL NUMBER FOR UDP
-- Protocol No. : **17** (**Decimal** Notation)
-- Protocol No. : **11** (**Hexadecimal** Notation)
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/eecc36a6-222e-403c-8e8b-880c341e7b78)
+- **SECOND Set**
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/7e50210c-3997-4eba-8585-ed72ac5c1044)
+  - DHCP **Request**  - Transaction ID **0x257e55a3**
+  - DHCP **ACK**      - Transaction ID **0x257e55a3**
 
-### **n)** PAIR OF UDP PACKETS
-- UDP Sent : 
-  - Source Port: **4339**
-  - Destination Port: **161**
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/4f716114-446e-4b9a-aab7-f6cf1c33cdc7)
+- **Importance**
+  - Its purpose is to uniquely identify a DHCP transaction between a client and a DHCP server. 
+  - Each DHCP message exchanged between the client and server contains this field, which helps in tracking and matching responses to corresponding requests.
+  - The Transaction-ID is a randomly generated 32-bit number that is unique for each DHCP transaction. This **uniqueness** is crucial because it allows the DHCP server to differentiate between different client requests and responses.
+  - Request-Response Matching
+  - Security and Anti-Spoofing
+  - Reliability
 
-- UDP Reply : 
-  - Source Port : **161**
-  - Destination Port : **4339**
-- ![image](https://github.com/NANDITHA90/IP-Lab4/assets/85455463/5d76d3bd-f5d5-4776-80c7-c79deeab895c)
-- The relation between the port numbers is that the **SOURCE PORT** on the **SEND** message is the **DESTINATION PORT** of the **REPLY** message. The **DESTINATION PORT** for the **SENT** message is also the **SOURCE PORT** for the **REPLY** message.
+### **f)** SOURCE & DESTINATION Addresses 
+- Src: 0.0.0.0, Dst: 255.255.255.255
+- Src: 192.168.1.1, Dst: 255.255.255.255
+- Src: 0.0.0.0, Dst: 255.255.255.255
+- Src: 192.168.1.1, Dst: 255.255.255.255
+
+### **g)** IP Address of Your DHCP Server
+- IP Address : **Your (client) IP address: 10.12.114.202**
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/4ebb4fbf-de06-488c-ad89-a6276a9f23a9)
+
+### **h)** IP Address of Your DHCP Server (offering to your host in the DHCP Offer message)
+- IP Address : **Your (client) IP address: 192.168.1.101**
+- The DHCP Offer message itself is the one that **contains** the offered DHCP address.
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/ba6abedd-fce5-460c-8a65-72d1388d71aa)
+
+### **i)** RELAY-AGENT
+- **Relay agent IP address: 0.0.0.0** --> This indicates that there is **NO relay agent** involved.
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/e1e79a43-0240-4b8e-a753-8452101d3e74)
+- **Relay agent IP address: 10.11.160.1** --> This indicates that there is a **relay agent involved** in my Experiment.
+- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/7b37a2c5-e3c3-4878-87b7-167c50509e8e)
+
+
+### **j)** Purpose of the Router and Subnet Mask
+- The **Router** line in a DHCP Offer message specifies the IP address of the **default gateway** for the client's subnet.
+- The **Default Gateway** is the network device that serves as the exit point for traffic destined for destinations outside the local subnet. 
+- The **Subnet Mask** line in a DHCP Offer message specifies the subnet mask associated with the IP address being offered to the client.
+- The **Subnet Mask** defines the range of IP addresses that belong to the same subnet. 
+
+### **k)** 
+- DHCP server **offers** a specific IP address
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/43d2e243-4af9-4164-af8f-6c9195c55281)
+- The Client **Requests** a Specific IP Address
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/a0dcb33c-ce57-46a6-bc66-ffa803fdaae1)
+- The **Clients' IP Address**
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/536987d7-7e7d-4b2b-8430-5c54b578edf3)
+
+### **l)** PURPOSE of Lease Time 
+- The **USER** is allowed to use the connection for a **specified period** of time, known as the Lease Time.
+- My Experiment Lease Time : **IP Address Lease Time: (7776000s) 90 days**
+- **IP Address Lease Time: (86400s) 1 day**
+
+### **m)** PURPOSE of DHCP Release 
+- The DHCP release message ends the users lease.
+- **YES**, DHCP Server issues an acknowledgment of receipt
+- If its lost, it will just continue to run until the lease expires.
+
+### **n)** ARP Packets
+- After clearing the DHCP filter from the Wireshark Window, the **ARP packets were sent and received** during the DHCP packet-exchange period.
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/a752a31e-2b01-4b80-9ff8-b813de8dd507)
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/3a701442-e7d9-4ac5-9ef9-6d5dcf60014a)
+- ARP Packets helps to sort out the MAC and IP addresses.
+- They ensure that devices can correctly address data to each other based on their respective IP addresses.
