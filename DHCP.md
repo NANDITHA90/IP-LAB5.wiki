@@ -74,10 +74,10 @@
   - Reliability
 
 ### **f)** SOURCE & DESTINATION Addresses 
-- Src: 0.0.0.0, Dst: 255.255.255.255
-- Src: 192.168.1.1, Dst: 255.255.255.255
-- Src: 0.0.0.0, Dst: 255.255.255.255
-- Src: 192.168.1.1, Dst: 255.255.255.255
+- Src: **0.0.0.0**, Dst: **255.255.255.255**
+- Src: **192.168.1.1**, Dst: **255.255.255.255**
+- Src: **0.0.0.0**, Dst: **255.255.255.255**
+- Src: **192.168.1.1**, Dst: **255.255.255.255**
 
 ### **g)** IP Address of Your DHCP Server
 - IP Address : **Your (client) IP address: 10.12.114.202**
