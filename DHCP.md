@@ -43,10 +43,14 @@
 - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/7cde41df-2d6a-443e-9964-a72004d5b55b)
 
 ### **d)** DHCP Discover & DHCP Request 
-- A DHCP Discover message is sent by a DHCP client to request network configuration parameters.
-- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/aa0c2ca9-495e-4cc9-9c2f-36a718f05515)
-- A DHCP Request message is sent by a DHCP client to formally request the offered network configuration parameters from a specific DHCP server.
-- ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/2dae8bc4-36f0-4c9f-98ef-cad1fa8d6cbc)
+- DHCP Discover
+  - A DHCP Discover message is sent by a DHCP client to request network configuration parameters.
+  - It is typically broadcasted on the local network to discover available DHCP servers.
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/aa0c2ca9-495e-4cc9-9c2f-36a718f05515)
+- DHCP Request 
+  - A DHCP Request message is sent by a DHCP client to formally request the offered network configuration parameters from a specific DHCP server.
+  - It is sent in response to a DHCP Offer message from the server. 
+  - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/2dae8bc4-36f0-4c9f-98ef-cad1fa8d6cbc)
 
 ### **l)** VALUE in LENGTH FEILD
 - The value in the Length field of a UDP header represents the **TOTAL LENGTH of the UDP DATAGRAM**, including both the **UDP HEADER and the UDP DATA (PAYLOAD)**.
