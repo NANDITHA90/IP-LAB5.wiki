@@ -101,7 +101,7 @@
 - The **Subnet Mask** line in a DHCP Offer message specifies the subnet mask associated with the IP address being offered to the client.
 - The **Subnet Mask** defines the range of IP addresses that belong to the same subnet. 
 
-### **k)** 
+### **k)** Client IP Address Selection
 - DHCP server **offers** a specific IP address
   - ![image](https://github.com/NANDITHA90/IP-LAB5/assets/85455463/43d2e243-4af9-4164-af8f-6c9195c55281)
 - The Client **Requests** a Specific IP Address
